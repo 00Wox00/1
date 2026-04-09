@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "учебная практика3/1.0.0": {
+        "runtime": {
+          "учебная практика3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "учебная практика3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

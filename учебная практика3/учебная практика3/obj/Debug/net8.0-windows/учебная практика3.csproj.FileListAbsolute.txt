@@ -1,0 +1,75 @@
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.exe
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.deps.json
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.runtimeconfig.json
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.Form1.resources
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.GenerateResource.cache
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfoInputs.cache
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfo.cs
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.CoreCompileInputs.cache
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\refint\учебная практика3.dll
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.genruntimeconfig.cache
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\ref\учебная практика3.dll
+C:\Users\sasha\source\repos\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.authorization.resources
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.exe
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.deps.json
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.runtimeconfig.json
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.authorization.resources
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.Form1.resources
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.GenerateResource.cache
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfoInputs.cache
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfo.cs
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.CoreCompileInputs.cache
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.sourcelink.json
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\refint\учебная практика3.dll
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.genruntimeconfig.cache
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\ref\учебная практика3.dll
+C:\Users\sasha\Source\Repos\test\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.TeacherForm.resources
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.exe
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.deps.json
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.runtimeconfig.json
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.authorization.resources
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.Form1.resources
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.TeacherForm.resources
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.GenerateResource.cache
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfoInputs.cache
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfo.cs
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.CoreCompileInputs.cache
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.sourcelink.json
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\refint\учебная практика3.dll
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.genruntimeconfig.cache
+C:\Users\sasha\Source\Repos\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\ref\учебная практика3.dll
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.exe
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.deps.json
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.runtimeconfig.json
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\bin\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.authorization.resources
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.Form1.resources
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.TeacherForm.resources
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная_практика3.ThemeManagerForm.resources
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.GenerateResource.cache
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfoInputs.cache
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.AssemblyInfo.cs
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.csproj.CoreCompileInputs.cache
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.sourcelink.json
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.dll
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\refint\учебная практика3.dll
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.pdb
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\учебная практика3.genruntimeconfig.cache
+C:\Users\sasha\Desktop\-3\учебная практика3\учебная практика3\obj\Debug\net8.0-windows\ref\учебная практика3.dll
